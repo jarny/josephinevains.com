@@ -18,7 +18,7 @@ window.SITE_DATA = {
       "title": "Genesis Baroque: Cantatas for Christmas",
       "location": "Christ Church, Castlemaine • St John’s Anglican Church, Flinders • Primrose Potter Salon, Melbourne Recital Centre",
       "description": "Internationally renowned French soprano Myriam Arbouz joins Genesis Baroque for a festive program featuring Graupner’s Angst und Jammer and Bach’s Jauchzet Gott in allen Landen, alongside Michel Corrette’s instrumental Christmas carol settings. Josephine Vains performs on baroque cello.",
-      "image": null,
+      "image": "images/screenshot-2025-01-03-112935.png",
       "book": "https://www.genesisbaroque.com.au/event/cantatas-for-christmas/",
       "project": null
     },
